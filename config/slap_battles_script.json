@@ -1,0 +1,7 @@
+{
+  "package": "slap-battles-script",
+  "target": "Slap Battles",
+  "version": "v2.4.5",
+  "arch": "x86_64",
+  "salt": "f8a10d"
+}
